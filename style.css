@@ -1,0 +1,18 @@
+:root { --ink:#12161C; --muted:#5B6470; --bg:#F3F5F8; --surface:#FFFFFF; --border:#E6E9EE; --accent:#1A3FA0; }
+@media (prefers-color-scheme: dark) { :root { --ink:#EEF1F5; --muted:#A7B0BC; --bg:#12161C; --surface:#1C222B; --border:#2A313C; --accent:#7FA6FF; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:-apple-system,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif; line-height:1.8; }
+main { max-width:720px; margin:0 auto; padding:32px 16px 64px; }
+header { display:flex; align-items:center; gap:12px; margin-bottom:24px; }
+header img { width:48px; height:48px; border-radius:11px; }
+header a { color:var(--ink); text-decoration:none; font-weight:700; font-size:18px; }
+h1 { font-size:26px; line-height:1.4; margin:0 0 8px; }
+h2 { font-size:18px; margin:32px 0 8px; }
+p, li { font-size:15px; }
+.muted { color:var(--muted); font-size:13px; }
+.card { background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:4px 20px; margin:16px 0; }
+a { color:var(--accent); }
+nav ul { list-style:none; padding:0; }
+nav li { padding:12px 0; border-bottom:1px solid var(--border); }
+nav li:last-child { border-bottom:none; }
+footer { margin-top:48px; color:var(--muted); font-size:13px; }
